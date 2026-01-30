@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRINTABLE: Link Up Lane Resource Book</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600;700&display=swap');
+        
+        :root {
+            --fuchsia: #d946ef;
+            --teal: #14b8a6;
+            --gold: #eab308;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background: #555;
+            padding: 20px;
+        }
+
+        /* Print Specific Styles */
+        @media print {
+            body { background: white; padding: 0; }
+            .no-print { display: none; }
+            .page-break { page-break-after: always; }
+        }
+
+        .printable-page {
+            width: 4in;
+            height: 6in;
+            background: white;
+            margin: 10px auto;
+            padding: 0.4in;
+            border: 1px dashed #ccc; /* Cut lines */
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        h1, h2 { font-family: 'Montserrat', sans-serif; text-transform: uppercase; }
+        
+        .page-num {
+            position: absolute;
+            bottom: 10px;
+            right: 15px;
+            font-size: 10px;
+            color: #999;
+        }
+
+        .category-header {
+            border-bottom: 3px solid var(--fuchsia);
+            margin-bottom: 12px;
+            padding-bottom: 4px;
+            font-weight: 700;
+            color: var(--teal);
+        }
+
+        .resource-item {
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .resource-name { font-weight: 700; font-size: 14px; display: block; }
+        .resource-detail { font-size: 12px; color: #333; }
+
+        .logo-box {
+            border: 4px solid var(--gold);
+            padding: 15px;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="no-print bg-white p-6 max-w-lg mx-auto mb-10 rounded-lg text-center shadow-xl">
+        <h1 class="text-xl font-bold mb-2">🖨️ Printable Resource Book</h1>
+        <p class="mb-4 text-sm">This is formatted for 4x6 pages. Use your browser's print function (Ctrl+P) and set "Pages per sheet" to 1 or 4 depending on your paper size.</p>
+        <button onclick="window.print()" class="bg-fuchsia-600 text-white px-6 py-2 rounded-full font-bold hover:bg-fuchsia-700 transition">Print Now ✨</button>
+    </div>
+
+    <!-- PAGE 1: COVER -->
+    <div class="printable-page page-break">
+        <div class="h-full flex flex-col justify-center border-4 border-fuchsia-500 p-4">
+            <div class="logo-box">
+                <span class="text-3xl">🏗️💎</span>
+                <h1 class="text-2xl font-bold leading-tight">LINK UP<br>LANE</h1>
+            </div>
+            <p class="text-center font-bold text-teal-600 text-sm italic">"Connecting You to the Resources You Need."</p>
+            <div class="mt-8 text-center text-xs">
+                <p class="font-bold">Founded by Kayla Winslow</p>
+                <p>Lane County, OR</p>
+            </div>
+        </div>
+        <span class="page-num">1</span>
+    </div>
+
+    <!-- PAGE 2: INTRO -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">✨ Welcome</h2>
+        <p class="text-sm italic mb-4">"I’ve walked these streets, and I’ve navigated these systems. You are not alone. This book is your first step toward a stable front door."</p>
+        <p class="text-xs text-gray-600">— Kayla Winslow</p>
+        <div class="mt-auto text-center text-4xl opacity-20">🏠</div>
+        <span class="page-num">2</span>
+    </div>
+
+    <!-- PAGE 3: CRISIS -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">🚨 Immediate Help</h2>
+        <div class="resource-item">
+            <span class="resource-name">CAHOOTS</span>
+            <span class="resource-detail">Eugene: 541-682-5111</span><br>
+            <span class="resource-detail">Springfield: 541-726-3714</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">White Bird Crisis</span>
+            <span class="resource-detail">541-687-4000 (24/7)</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">SASS</span>
+            <span class="resource-detail">541-343-7277 (Sexual Assault)</span>
+        </div>
+        <span class="page-num">3</span>
+    </div>
+
+    <!-- PAGE 4: HOUSING ENTRY -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">🔑 Housing Entry</h2>
+        <p class="text-[10px] uppercase font-bold text-fuchsia-600 mb-2">Must-Do Action:</p>
+        <div class="resource-item border-l-2 border-gold-500 pl-2">
+            <span class="resource-name">Coordinated Entry</span>
+            <span class="resource-detail">Get on the "Centralized List" for vouchers.</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">First Baptist Church</span>
+            <span class="resource-detail">Assessments: Tue/Thu 9am-3pm</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">White Bird Clinic</span>
+            <span class="resource-detail">Ask for Housing Assessment</span>
+        </div>
+        <span class="page-num">4</span>
+    </div>
+
+    <!-- PAGE 5: SHELTER SINGLES -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">🌙 Adult Shelter</h2>
+        <div class="resource-item">
+            <span class="resource-name">Navigation Center</span>
+            <span class="resource-detail">1000 Highway 99N (Low barrier)</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">Dusk to Dawn</span>
+            <span class="resource-detail">Seasonal overnight camping.</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">Eugene Mission</span>
+            <span class="resource-detail">1509 W 1st Ave. (541-344-3251)</span>
+        </div>
+        <span class="page-num">5</span>
+    </div>
+
+    <!-- PAGE 6: SHELTER FAMILIES -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">👨‍👩‍👧 Family Shelter</h2>
+        <div class="resource-item">
+            <span class="resource-name">First Place Family Center</span>
+            <span class="resource-detail">1995 W 6th Ave. (541-342-7728)</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">Looking Glass (Station 7)</span>
+            <span class="resource-detail">Youth under 18: 541-689-3111</span>
+        </div>
+        <span class="page-num">6</span>
+    </div>
+
+    <!-- PAGE 7: FOOD MEALS -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">🥘 Hot Meals</h2>
+        <div class="resource-item">
+            <span class="resource-name">The Dining Room</span>
+            <span class="resource-detail">270 W 8th Ave. Mon-Thu 12-3pm</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">Ebbert Memorial (SPFD)</span>
+            <span class="resource-detail">532 C St. Mon/Wed/Fri</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">Breakfast Brigade</span>
+            <span class="resource-detail">W. Jefferson Park (Daily AM)</span>
+        </div>
+        <span class="page-num">7</span>
+    </div>
+
+    <!-- PAGE 8: FOOD BOXES -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">🛒 Groceries</h2>
+        <div class="resource-item">
+            <span class="resource-name">FOOD For Lane County</span>
+            <span class="resource-detail">770 Bailey Hill Rd.</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">SNAP (EBT) Office</span>
+            <span class="resource-detail">2885 Chad Dr. (541-686-7878)</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">Burrito Brigade</span>
+            <span class="resource-detail">Check "Little Free Pantries"</span>
+        </div>
+        <span class="page-num">8</span>
+    </div>
+
+    <!-- PAGE 9: DAY CENTERS -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">☀️ Day Centers</h2>
+        <div class="resource-item">
+            <span class="resource-name">White Bird Front Rooms</span>
+            <span class="resource-detail">341 E 12th Ave. (Mail/Phones)</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">Service Station</span>
+            <span class="resource-detail">450 Hwy 99N (Adults 18+)</span>
+        </div>
+        <span class="page-num">9</span>
+    </div>
+
+    <!-- PAGE 10: HYGIENE -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">🧼 Hygiene</h2>
+        <div class="resource-item">
+            <span class="resource-name">Washington Park</span>
+            <span class="resource-detail">2025 Washington St. (Showers)</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">Laundry Love</span>
+            <span class="resource-detail">Free laundry (Check schedule)</span>
+        </div>
+        <span class="page-num">10</span>
+    </div>
+
+    <!-- PAGE 11: MEDICAL -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">🏥 Medical</h2>
+        <div class="resource-item">
+            <span class="resource-name">White Bird Medical</span>
+            <span class="resource-detail">541-344-8302</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">RiverStone Clinic</span>
+            <span class="resource-detail">541-682-3550</span>
+        </div>
+        <span class="page-num">11</span>
+    </div>
+
+    <!-- PAGE 12: MENTAL HEALTH -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">🧠 Mental Health</h2>
+        <div class="resource-item">
+            <span class="resource-name">Hourglass Crisis Center</span>
+            <span class="resource-detail">71 Centennial Loop (24/7 Walk-in)</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">Buckley Detox</span>
+            <span class="resource-detail">541-762-4357</span>
+        </div>
+        <span class="page-num">12</span>
+    </div>
+
+    <!-- PAGE 13: ID & PAPERS -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">🆔 ID & Papers</h2>
+        <div class="resource-item">
+            <span class="resource-name">White Bird ID Project</span>
+            <span class="resource-detail">Help getting Birth Certs/Oregon ID</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">DHS Fee Waivers</span>
+            <span class="resource-detail">Ask your SNAP worker about ID vouchers.</span>
+        </div>
+        <span class="page-num">13</span>
+    </div>
+
+    <!-- PAGE 14: TRANSPORT -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">🚌 Transport</h2>
+        <div class="resource-item">
+            <span class="resource-name">LTD Bus Passes</span>
+            <span class="resource-detail">Ask White Bird for "Reduced Fare"</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">PeaceHealth Rides</span>
+            <span class="resource-detail">Bike-share program info.</span>
+        </div>
+        <span class="page-num">14</span>
+    </div>
+
+    <!-- PAGE 15: YOUTH -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">🎒 Youth (<24)</h2>
+        <div class="resource-item">
+            <span class="resource-name">Looking Glass New Source</span>
+            <span class="resource-detail">541-686-4060 (Day center)</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">Hosea Youth Services</span>
+            <span class="resource-detail">541-344-5583 (Meals/Laundry)</span>
+        </div>
+        <span class="page-num">15</span>
+    </div>
+
+    <!-- PAGE 16: VETERANS -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">🎖️ Veterans</h2>
+        <div class="resource-item">
+            <span class="resource-name">VA Clinic (Eugene)</span>
+            <span class="resource-detail">541-607-0897</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">SSVF (St. Vincent)</span>
+            <span class="resource-detail">Veteran Housing Help</span>
+        </div>
+        <span class="page-num">16</span>
+    </div>
+
+    <!-- PAGE 17: LEGAL -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">⚖️ Legal Aid</h2>
+        <div class="resource-item">
+            <span class="resource-name">Oregon Law Center</span>
+            <span class="resource-detail">541-485-1017 (Eviction Help)</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">CLDC</span>
+            <span class="resource-detail">541-687-9180 (Rights Info)</span>
+        </div>
+        <span class="page-num">17</span>
+    </div>
+
+    <!-- PAGE 18: SAFETY -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">💜 Safety (DV)</h2>
+        <div class="resource-item">
+            <span class="resource-name">Hope & Safety Center</span>
+            <span class="resource-detail">541-485-6513 (24/7 Hotline)</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">ShelterCare DV</span>
+            <span class="resource-detail">Safe housing transitions.</span>
+        </div>
+        <span class="page-num">18</span>
+    </div>
+
+    <!-- PAGE 19: JOBS -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">💼 Jobs</h2>
+        <div class="resource-item">
+            <span class="resource-name">WorkSource Oregon</span>
+            <span class="resource-detail">2510 Oakmont Way</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">Goodwill Job Connect</span>
+            <span class="resource-detail">541-345-1801</span>
+        </div>
+        <span class="page-num">19</span>
+    </div>
+
+    <!-- PAGE 20: PETS -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">🐾 Pets</h2>
+        <div class="resource-item">
+            <span class="resource-name">Pro-Bone-O</span>
+            <span class="resource-detail">Free Vet Clinics & Food</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">Greenhill Humane</span>
+            <span class="resource-detail">Emergency Boarding</span>
+        </div>
+        <span class="page-num">20</span>
+    </div>
+
+    <!-- PAGE 21: RECOVERY -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">🔄 Recovery</h2>
+        <div class="resource-item">
+            <span class="resource-name">Willamette Family</span>
+            <span class="resource-detail">541-762-1771</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">Oxford House</span>
+            <span class="resource-detail">Sober living search.</span>
+        </div>
+        <span class="page-num">21</span>
+    </div>
+
+    <!-- PAGE 22: GEAR -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">🧺 Gear</h2>
+        <div class="resource-item">
+            <span class="resource-name">White Bird Outreach</span>
+            <span class="resource-detail">Sleeping bags/Tents (Seasonal)</span>
+        </div>
+        <div class="resource-item">
+            <span class="resource-name">St. Vinnies Boutique</span>
+            <span class="resource-detail">Clothing vouchers.</span>
+        </div>
+        <span class="page-num">22</span>
+    </div>
+
+    <!-- PAGE 23: NOTES -->
+    <div class="printable-page page-break">
+        <h2 class="category-header">📝 My Info</h2>
+        <div class="mt-2 text-[10px] space-y-4">
+            <p class="border-b border-gray-300 pb-1">Caseworker: _________________</p>
+            <p class="border-b border-gray-300 pb-1">Housing ID: _________________</p>
+            <p class="border-b border-gray-300 pb-1">Next Appt: _________________</p>
+        </div>
+        <span class="page-num">23</span>
+    </div>
+
+    <!-- PAGE 24: BACK -->
+    <div class="printable-page flex flex-col items-center justify-center text-center">
+        <h2 class="text-lg font-bold text-fuchsia-600">LINK UP LANE</h2>
+        <p class="text-xs mb-4 italic">"We are in this together."</p>
+        <div class="text-[10px] space-y-1">
+            <p><strong>Email:</strong> [Your Email Here]</p>
+            <p><strong>Phone:</strong> [Your Phone Here]</p>
+            <p>Eugene, Oregon</p>
+        </div>
+        <div class="mt-8 text-[8px] text-gray-400">
+            *Disclaimer: This guide is a peer-navigation tool. Resources change daily.*
+        </div>
+        <span class="page-num">24</span>
+    </div>
+
+</body>
+</html>
+# This is a basic workflow to help you get started with Actions
+
+name: CI
+
+# Controls when the workflow will run
+on:
+  # Triggers the workflow on push or pull request events but only for the "main" branch
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+# A workflow run is made up of one or more jobs that can run sequentially or in parallel
+jobs:
+  # This workflow contains a single job called "build"
+  build:
+    # The type of runner that the job will run on
+    runs-on: ubuntu-latest
+
+    # Steps represent a sequence of tasks that will be executed as part of the job
+    steps:
+      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
+      - uses: actions/checkout@v4
+
+      # Runs a single command using the runners shell
+      - name: Run a one-line script
+        run: echo Hello, world!
+
+      # Runs a set of commands using the runners shell
+      - name: Run a multi-line script
+        run: |
+          echo Add other actions to build,
+          echo test, and deploy your project.
